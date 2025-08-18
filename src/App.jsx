@@ -205,7 +205,7 @@ const App = () => {
                     <div className="grid md:grid-cols-5 gap-12 items-center">
                         <div className="md:col-span-2">
                             <div className="bg-gray-800 p-2 rounded-lg shadow-lg">
-                               <img src={`https://placehold.co/400x400/1a202c/76e6e6?text=VB`} alt={user.name} className="rounded-lg w-full" />
+                               <img src={"/vikas_photo2.jpg"} alt={user.name} className="rounded-lg w-40 h-48 object-cover mx-auto" />
                             </div>
                         </div>
                         <div className="md:col-span-3">
