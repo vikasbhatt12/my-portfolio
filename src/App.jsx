@@ -66,7 +66,7 @@ const App = () => {
             linkedin: "https://linkedin.com/in/vikasbhatt02",
             github: "https://github.com/vikasbhatt12",
         },
-        resumeUrl: "/Vikas_resume_IN.pdf"
+        resumeUrl: "/VikasBhatt.pdf"
     };
 
     const skills = [
